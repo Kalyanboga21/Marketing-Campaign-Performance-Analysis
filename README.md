@@ -94,7 +94,7 @@ The slicers allow users to dynamically explore campaign performance across diffe
 ## 📁 Project Files
 
 - `Marketing_Campaign_Performance_Analysis.xlsx` – Excel workbook containing the analysis and interactive dashboard.
-- `Dashboard` – Dashboard screenshot.
+- `Dashboard` – Dashboard screenshot. 
 
 ## 👨‍💻 Author
 **Kalyan Boga**
